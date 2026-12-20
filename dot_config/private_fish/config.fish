@@ -15,27 +15,36 @@ if status is-interactive
     abbr --set-cursor='%' cme chezmoi edit --apply ~/.config/%
 
     # https://www.reddit.com/r/fishshell/comments/1he9bd8/what_are_you_abbreviations/
-    abbr --set-cursor='%' -- gcm 'git commit -m "%" -a'
     abbr --position anywhere --add p0 "&> /dev/null" # Pipe everything to /dev/null
     abbr --position anywhere --add pm "| less"
     abbr --position anywhere --add py " -o yaml | less"
 
     abbr m less
+    abbr f fresh
     abbr --position anywhere mm "| less"
     zoxide init fish | source
     bind ctrl-z 'fg 2>/dev/null; commandline -f repaint' # https://github.com/helix-editor/helix/wiki/Recipes#fish
+    
     abbr kl kubectl --context ifed-lab
     abbr kd kubectl --context ifed-dev
     abbr kp kubectl --context ifed
-    abbr ke kubectl --context ifed-exam
+    abbr kex kubectl --context ifed-exam
     abbr ked kubectl --context edusupport
+
+    abbr fcr source ~/.config/fish/config.fish # fish/config reload
 
     abbr gclrug --set-cursor='%' git clone git@github.com:rijksuniversiteit-groningen/%.git
     abbr gclm --set-cursor='%' git clone git@github.com:MarkHooijkaas/%.git
     abbr gclk --set-cursor='%' git clone git@github.com:kisst-org/%.git
     abbr gg lazygit
-    abbr gl 'git log --format="%h %ai  %an  %s"'
-    abbr fcr source ~/.config/fish/config.fish # fish/config reload
+    abbr g    git
+    abbr gd   git diff
+    abbr gs   git status
+    abbr gcb  git checkout --branch
+    abbr gph  git push
+    abbr gpl  git pull
+    abbr gl  'git log --format="%h %ai  %an  %s"'
+    abbr --set-cursor='%' -- gcm 'git commit -m "%" -a'
 
     set -gx EDITOR hx
 end
