@@ -20,6 +20,8 @@ keybinds preset="default" primary="Ctrl Shift" {
         bind "Ctrl Shift k" { SwitchSession { name "karmah";       cwd "/Users/mark/work/kisst/karmah"; }; }
         bind "Ctrl Shift a" { SwitchSession { name "gitops-apps";  cwd "/Users/mark/work/rug/gitops-apps"; }; }
         bind "Ctrl Shift i" { SwitchSession { name "gitops-infra"; cwd "/Users/mark/work/rug/gitops-infra"; }; }
+        # ctrl-shift-c does not seem to work on fedora/xfce, so also use ctrl-shift-l
+        bind "Ctrl Shift l" { SwitchSession { name "config";       cwd "/Users/mark/work/mark/chezmark"; }; }
         bind "Ctrl Shift c" { SwitchSession { name "config";       cwd "/Users/mark/work/mark/chezmark"; }; }
         bind "Ctrl Shift w" {
             LaunchOrFocusPlugin "session-manager" {
