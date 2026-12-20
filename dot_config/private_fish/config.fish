@@ -13,6 +13,7 @@ if status is-interactive
     abbr cmup chezmoi update
     abbr cmun chezmoi unmanaged
     abbr --set-cursor='%' cme chezmoi edit --apply ~/.config/%
+    abbr zk zellij setup --dump-keybinds default
 
     # https://www.reddit.com/r/fishshell/comments/1he9bd8/what_are_you_abbreviations/
     abbr --position anywhere --add p0 "&> /dev/null" # Pipe everything to /dev/null
