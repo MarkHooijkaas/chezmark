@@ -7,6 +7,11 @@ keybinds preset="default" primary="Ctrl Shift" {
         // unbind "Ctrl q"
         // bind "Ctrl Shift q" { Quit; }
         unbind "Alt p"   // adds pipe in fish
+        unbind "Alt f"   // file menu in fresh
+        unbind "Alt h"   // no vi-bindings, just use arrows, help menu in fresh
+        unbind "Alt j"   // no vi-bindings, just use arrows
+        unbind "Alt k"   // no vi-bindings, just use arrows
+        unbind "Alt l"   // no vi-bindings, just use arrows
         unbind "Ctrl Shift n"
         bind "Ctrl Shift PageUp"   { GoToPreviousTab; }
         bind "Ctrl Shift PageDown" { GoToNextTab; }
