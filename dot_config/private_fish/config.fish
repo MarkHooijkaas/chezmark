@@ -34,6 +34,7 @@ if status is-interactive
     abbr gclm --set-cursor='%' git clone git@github.com:MarkHooijkaas/%.git
     abbr gclk --set-cursor='%' git clone git@github.com:kisst-org/%.git
     abbr gg lazygit
+    abbr gl 'git log --format="%h %ai  %an  %s"'
     abbr fcr source ~/.config/fish/config.fish # fish/config reload
 
     set -gx EDITOR hx
