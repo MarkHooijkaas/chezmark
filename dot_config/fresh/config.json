@@ -1,0 +1,54 @@
+{
+  "version": 4,
+  "editor": {
+    "show_status_bar": true,
+    "show_menu_bar": true,
+    "show_tab_bar": true,
+    "show_horizontal_scrollbar": false,
+    "auto_hide_tab_bar": true,
+    "highlight_current_column": true,
+    "show_prompt_line": true,
+    "rainbow_indentation": true,
+    "auto_close": false,
+    "ensure_final_newline_on_save": true,
+    "nerd_font_icons": true,
+    "terminal_auto_title": false,
+    "trim_trailing_whitespace_on_save": true,
+    "whitespace_spaces_trailing": true,
+    "show_tilde": false
+  },
+  "active_keybinding_map": "default",
+  "keybindings": [
+    {
+      "key": ",",
+      "modifiers": ["ctrl"],
+      "action": "open_settings"
+    },
+    {
+      "action": "close_tab",
+      "key": "w",
+      "modifiers": ["ctrl"]
+    },
+    {
+      "action": "save_all",
+      "key": "s",
+      "modifiers": ["ctrl"]
+    },
+    {
+      "action": "next_buffer",
+      "key": "tab",
+      "modifiers": ["ctrl"]
+    },    
+    {
+      "action": "previous_buffer",
+      "key": "tab",
+      "modifiers": ["ctrl","shift"]
+    }
+
+
+  ],
+  "file_explorer": {
+    "show_hidden": true,
+    "auto_open_on_last_buffer_close": false
+  }
+}
