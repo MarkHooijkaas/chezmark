@@ -6,7 +6,6 @@
     "show_tab_bar": true,
     "show_horizontal_scrollbar": false,
     "auto_hide_tab_bar": true,
-    "highlight_current_column": true,
     "show_prompt_line": true,
     "rainbow_indentation": true,
     "auto_close": false,
@@ -14,8 +13,9 @@
     "nerd_font_icons": true,
     "terminal_auto_title": false,
     "trim_trailing_whitespace_on_save": true,
-    "whitespace_spaces_trailing": true,
-    "show_tilde": false
+    "show_tilde": false,
+    "completion_popup_auto_show": true,
+    "whitespace_spaces_trailing": true
   },
   "active_keybinding_map": "default",
   "keybindings": [
