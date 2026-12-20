@@ -22,6 +22,7 @@ keybinds preset="default" primary="Ctrl Shift" {
         bind "Ctrl Shift r" { SwitchToMode "resize"; }
         bind "Ctrl Shift f" { ToggleFocusFullscreen;}
         bind "Ctrl Shift m" { FocusNextPane; }
+        bind "Ctrl Esc"     { FocusNextPane; } // setxkbmap -option caps:escape 
         bind "Ctrl Shift k" { SwitchSession { name "karmah";       cwd "/Users/mark/work/kisst/karmah"; }; }
         bind "Ctrl Shift a" { SwitchSession { name "gitops-apps";  cwd "/Users/mark/work/rug/gitops-apps"; }; }
         bind "Ctrl Shift i" { SwitchSession { name "gitops-infra"; cwd "/Users/mark/work/rug/gitops-infra"; }; }

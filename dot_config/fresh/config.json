@@ -15,35 +15,17 @@
     "trim_trailing_whitespace_on_save": true,
     "show_tilde": false,
     "completion_popup_auto_show": true,
-    "whitespace_spaces_trailing": true
+    "whitespace_spaces_trailing": true,
   },
   "active_keybinding_map": "default",
   "keybindings": [
-    {
-      "key": ",",
-      "modifiers": ["ctrl"],
-      "action": "open_settings"
-    },
-    {
-      "action": "close_tab",
-      "key": "w",
-      "modifiers": ["ctrl"]
-    },
-    {
-      "action": "save_all",
-      "key": "s",
-      "modifiers": ["ctrl"]
-    },
-    {
-      "action": "next_buffer",
-      "key": "pgdn",
-      "modifiers": ["ctrl"]
-    },        
-    {
-      "action": "prev_buffer",
-      "key": "pgup",
-      "modifiers": ["ctrl"]
-    },
+    { "modifiers": ["ctrl"],         "key": ",",    "action": "open_settings" },
+    { "modifiers": ["ctrl"],         "key": "w",    "action": "close_tab" },
+    { "modifiers": ["ctrl"],         "key": "s",    "action": "save_all" },
+    { "modifiers": ["ctrl"],         "key": "pgup", "action": "prev_buffer" },
+    { "modifiers": ["ctrl"],         "key": "pgdn", "action": "next_buffer" },
+    { "modifiers": ["ctrl"],         "key": "u",    "action": "undo" },
+    { "modifiers": ["ctrl","shift"], "key": "u",    "action": "redo" },
   ],
   "file_explorer": {
     "show_hidden": true,
