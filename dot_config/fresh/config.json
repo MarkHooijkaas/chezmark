@@ -40,7 +40,7 @@
       "modifiers": ["ctrl"]
     },        
     {
-      "action": "previous_buffer",
+      "action": "prev_buffer",
       "key": "pgup",
       "modifiers": ["ctrl"]
     },
