@@ -36,16 +36,14 @@
     },
     {
       "action": "next_buffer",
-      "key": "tab",
+      "key": "pgdn",
       "modifiers": ["ctrl"]
-    },    
+    },        
     {
       "action": "previous_buffer",
-      "key": "tab",
-      "modifiers": ["ctrl","shift"]
-    }
-
-
+      "key": "pgup",
+      "modifiers": ["ctrl"]
+    },
   ],
   "file_explorer": {
     "show_hidden": true,

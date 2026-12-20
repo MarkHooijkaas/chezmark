@@ -8,8 +8,8 @@ keybinds preset="default" primary="Ctrl Shift" {
         // bind "Ctrl Shift q" { Quit; }
         unbind "Alt p"   // adds pipe in fish
         unbind "Ctrl Shift n"
-        bind "Ctrl PageUp"   { GoToPreviousTab; }
-        bind "Ctrl PageDown" { GoToNextTab; }
+        bind "Ctrl Shift PageUp"   { GoToPreviousTab; }
+        bind "Ctrl Shift PageDown" { GoToNextTab; }
         // Do not use Ctrl-Shift-n for resize mode, since that always opens new window
         // use ctrl-shift-r instead for resize mode
         // see https://github.com/zellij-org/zellij/issues/6021,
@@ -20,7 +20,7 @@ keybinds preset="default" primary="Ctrl Shift" {
         bind "Ctrl Shift k" { SwitchSession { name "karmah";       cwd "/Users/mark/work/kisst/karmah"; }; }
         bind "Ctrl Shift a" { SwitchSession { name "gitops-apps";  cwd "/Users/mark/work/rug/gitops-apps"; }; }
         bind "Ctrl Shift i" { SwitchSession { name "gitops-infra"; cwd "/Users/mark/work/rug/gitops-infra"; }; }
-        # ctrl-shift-c does not seem to work on fedora/xfce, so also use ctrl-shift-l
+        // ctrl-shift-c does not seem to work on fedora/xfce, so also use ctrl-shift-l
         bind "Ctrl Shift l" { SwitchSession { name "config";       cwd "/Users/mark/work/mark/chezmark"; }; }
         bind "Ctrl Shift c" { SwitchSession { name "config";       cwd "/Users/mark/work/mark/chezmark"; }; }
         bind "Ctrl Shift w" {
