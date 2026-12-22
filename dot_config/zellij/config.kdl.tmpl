@@ -4,7 +4,8 @@
 
 keybinds preset="default" primary="Ctrl Shift" {
     shared_except "locked" {
-        bind "Ctrl Shift f" { ToggleBars; } // { ToggleFocusFullscreen;}
+        bind "Ctrl Shift z" { ToggleBars; } 
+        bind "Ctrl Shift f" { ToggleFocusFullscreen;}
         bind "Ctrl Shift m" { FocusNextPane; }
         bind "Ctrl Esc"     { FocusNextPane; } // setxkbmap -option caps:escape 
         bind "Ctrl Shift h" { SwitchSession { name "home";         cwd "{{ .chezmoi.homeDir }}"; }; }
