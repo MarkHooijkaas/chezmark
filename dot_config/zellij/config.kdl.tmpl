@@ -66,6 +66,10 @@ default_mode "normal"
 
 nested_session_handling "never"
 terminal {
+{{ if eq .chezmoi.os "darwin" }}
+    font_size 15
+{{ else }}
     font_size 20
+{{ end }}
 }
 show_startup_tips false
