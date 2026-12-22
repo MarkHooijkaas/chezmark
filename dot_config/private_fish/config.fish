@@ -49,7 +49,8 @@ if status is-interactive
 
     abbr gl  'git log --format="%h %ai  %an  %s"'
     abbr gll 'git log --all --decorate --oneline --graph'
-    abbr --set-cursor='%' -- gcm 'git commit -m "%"'
+    abbr --set-cursor='%' -- gcm  'git commit -m "%"'
+    abbr --set-cursor='%' -- gcma 'git commit -m "%" -a'
 
     set -gx EDITOR hx
 end
