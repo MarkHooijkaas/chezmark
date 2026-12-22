@@ -8,12 +8,10 @@ keybinds preset="default" primary="Ctrl Shift" {
         bind "Ctrl Shift m" { FocusNextPane; }
         bind "Ctrl Esc"     { FocusNextPane; } // setxkbmap -option caps:escape 
         bind "Ctrl Shift h" { SwitchSession { name "home";         cwd "{{ .chezmoi.homeDir }}"; }; }
+        bind "Ctrl Shift c" { SwitchSession { name "config";       cwd "{{ .chezmoi.homeDir }}/work/mark/chezmark"; }; }
         bind "Ctrl Shift k" { SwitchSession { name "karmah";       cwd "{{ .chezmoi.homeDir }}/work/kisst/karmah"; }; }
         bind "Ctrl Shift a" { SwitchSession { name "gitops-apps";  cwd "{{ .chezmoi.homeDir }}/work/rug/gitops-apps"; }; }
         bind "Ctrl Shift i" { SwitchSession { name "gitops-infra"; cwd "{{ .chezmoi.homeDir }}/work/rug/gitops-infra"; }; }
-        // ctrl-shift-c does not seem to work on fedora/xfce, so also use ctrl-shift-l
-        bind "Ctrl Shift l" { SwitchSession { name "config";       cwd "{{ .chezmoi.homeDir }}/work/mark/chezmark"; }; }
-        bind "Ctrl Shift c" { SwitchSession { name "config";       cwd "{{ .chezmoi.homeDir }}/work/mark/chezmark"; }; }
     }
     normal {
         // unbind "Ctrl q"
@@ -72,6 +70,7 @@ terminal {
     font_size 15
 {{ else }}
     font_size 20
+    copy_keys "Ctrl Shift Insert"  // do not use ctrl-shift-c
 {{ end }}
 }
 show_startup_tips false
