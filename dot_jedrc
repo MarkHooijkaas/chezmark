@@ -6,12 +6,12 @@ WRAP_INDENTS = 0;
 LINENUMBERS = 1;
 ADD_NEWLINE= 1;
 
-define global_mode_hook ( hook_name ) 
+define global_mode_hook ( hook_name )
 {
   local_setkey("bol", "\eOH");
   local_setkey("eol", "\eOF");
   local_setkey("skip_word",     "\e[1;5C");
-  local_setkey("bskip_word",    "\e[1;5D"); 
+  local_setkey("bskip_word",    "\e[1;5D");
   local_setkey("backward_paragraph",     "\e[5~");
   local_setkey("forward_paragraph",     "\e[6~");
   local_setkey("self_insert_cmd", "^I");
