@@ -4,7 +4,7 @@
 
 keybinds preset="default" primary="Ctrl Shift" {
     shared_except "locked" {
-        bind "Ctrl Shift f" { ToggleFocusFullscreen;}
+        bind "Ctrl Shift f" { ToggleBars; } // { ToggleFocusFullscreen;}
         bind "Ctrl Shift m" { FocusNextPane; }
         bind "Ctrl Esc"     { FocusNextPane; } // setxkbmap -option caps:escape 
         bind "Ctrl Shift k" { SwitchSession { name "karmah";       cwd "/Users/mark/work/kisst/karmah"; }; }
@@ -63,7 +63,8 @@ web_client {
 
 default_mode "normal"
 
-
+mode_hints_when_bars_hidden false
+hidden_bars_notification false
 nested_session_handling "never"
 terminal {
 {{ if eq .chezmoi.os "darwin" }}
