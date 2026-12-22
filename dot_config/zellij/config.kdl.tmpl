@@ -12,6 +12,8 @@ keybinds preset="default" primary="Ctrl Shift" {
         bind "Ctrl Shift k" { SwitchSession { name "karmah";       cwd "{{ .chezmoi.homeDir }}/work/kisst/karmah"; }; }
         bind "Ctrl Shift a" { SwitchSession { name "gitops-apps";  cwd "{{ .chezmoi.homeDir }}/work/rug/gitops-apps"; }; }
         bind "Ctrl Shift i" { SwitchSession { name "gitops-infra"; cwd "{{ .chezmoi.homeDir }}/work/rug/gitops-infra"; }; }
+        bind "Ctrl Shift y" { Run "yazi"    { floating true; close_on_exit true; width "98%"; height "98%"; }; }
+        bind "Ctrl Shift l" { Run "lazygit" { floating true; close_on_exit true; width "98%"; height "98%"; border_style "double"; }; }
     }
     normal {
         // unbind "Ctrl q"
@@ -44,7 +46,8 @@ keybinds preset="default" primary="Ctrl Shift" {
         // bind "Ctrl Shift k" { SwitchSession { name "karmah"}; }
     }
 }
-session_name "config"
+session_name "home"
+attach_to_session true
 
 // Plugin aliases - can be used to change the implementation of Zellij
 // changing these requires a restart to take effect
@@ -66,6 +69,7 @@ mode_hints_when_bars_hidden false
 hidden_bars_notification false
 nested_session_handling "never"
 terminal {
+    ligatures false
 {{ if eq .chezmoi.os "darwin" }}
     font_size 15
 {{ else }}
