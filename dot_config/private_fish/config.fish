@@ -13,7 +13,7 @@ if status is-interactive
     abbr cmup chezmoi update
     abbr cmun chezmoi unmanaged
     abbr --set-cursor='%' cme chezmoi edit --apply ~/.config/%
-    abbr zk zellij setup --dump-keybinds default
+    abbr zk 'zellij setup --dump-keybinds default | less'
 
     # https://www.reddit.com/r/fishshell/comments/1he9bd8/what_are_you_abbreviations/
     abbr --position anywhere --add p0 "&> /dev/null" # Pipe everything to /dev/null
@@ -25,7 +25,7 @@ if status is-interactive
     abbr --position anywhere mm "| less"
     zoxide init fish | source
     bind ctrl-z 'fg 2>/dev/null; commandline -f repaint' # https://github.com/helix-editor/helix/wiki/Recipes#fish
-    
+
     abbr kl kubectl --context ifed-lab
     abbr kd kubectl --context ifed-dev
     abbr kp kubectl --context ifed
@@ -41,11 +41,15 @@ if status is-interactive
     abbr g    git
     abbr gd   git diff
     abbr gs   git status
-    abbr gcb  git checkout --branch
+    abbr gcb  git checkout -b
     abbr gph  git push
     abbr gpl  git pull
+    abbr gpa  git add --patch
+    abbr gsw  git switch
+
     abbr gl  'git log --format="%h %ai  %an  %s"'
-    abbr --set-cursor='%' -- gcm 'git commit -m "%" -a'
+    abbr gll 'git log --all --decorate --oneline --graph'
+    abbr --set-cursor='%' -- gcm 'git commit -m "%"'
 
     set -gx EDITOR hx
 end
