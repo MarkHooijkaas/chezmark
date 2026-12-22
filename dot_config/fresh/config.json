@@ -1,6 +1,7 @@
 {
   "version": 4,
   "editor": {
+    "trim_trailing_whitespace_on_save": true,
     "show_status_bar": true,
     "show_menu_bar": true,
     "show_tab_bar": true,
@@ -8,15 +9,15 @@
     "auto_hide_tab_bar": true,
     "show_prompt_line": true,
     "rainbow_indentation": true,
-    "auto_close": false,
     "ensure_final_newline_on_save": true,
     "nerd_font_icons": true,
     "terminal_auto_title": false,
-    "trim_trailing_whitespace_on_save": true,
     "show_tilde": false,
     "completion_popup_auto_show": true,
     "whitespace_spaces_trailing": true,
     "highlight_occurrences": false,
+    "auto_save_interval_secs": 2,
+    "auto_save_enabled": true,
   },
   "active_keybinding_map": "default",
   "keybindings": [
