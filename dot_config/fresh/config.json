@@ -13,7 +13,7 @@
     "nerd_font_icons": true,
     "terminal_auto_title": false,
     "show_tilde": false,
-    "completion_popup_auto_show": true,
+    "completion_popup_auto_show": false,
     "whitespace_spaces_trailing": true,
     "highlight_occurrences": false,
     "auto_save_interval_secs": 2,
