@@ -43,6 +43,7 @@
 [diff]
     colorMoved = default
     submodule = log
+	wsErrorHighlight = all
 [pull]
 	ff = only
 [push]
