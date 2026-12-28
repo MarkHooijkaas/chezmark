@@ -64,7 +64,7 @@
     "borderStyle": "rounded",
     "bracketPairColorization": false,
     "fullLineSelection": false,
-    "menuBar": true,
+    "menuBar": false,
     "transparentBackground": false,
     "saveAllOnQuit": true,
     "saveAllOnQuitExceptUnnamed": false,

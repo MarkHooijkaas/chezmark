@@ -1,4 +1,6 @@
 {
+  "file.save": "ctrl+k ctrl+s",
+  "file.saveAll": "ctrl+s",
   "menubar.toggle": "ctrl+m",
   "settings.openUI": "ctrl+,"
 }
