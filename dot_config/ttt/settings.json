@@ -105,6 +105,13 @@
     "shellIntegration": true
   },
   "lsp": {
+    "servers": {
+      "lua": {
+        "command": [
+          "lua-language-server"
+        ]
+      }
+    },
     "saveOnRename": false,
     "hoverDelay": 500,
     "notifyAvailability": false
