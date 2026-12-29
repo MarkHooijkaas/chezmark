@@ -106,6 +106,16 @@
   },
   "lsp": {
     "servers": {
+      "bash": {
+        "command": [
+          "bash-language-server",
+          "start"
+        ],
+        "languages": {
+          ".bash": "bash",
+          ".sh": "sh"
+        }
+      },
       "lua": {
         "command": [
           "lua-language-server"
